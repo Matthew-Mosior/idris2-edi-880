@@ -1,0 +1,10 @@
+[custom.all.edi-880]
+type = "local"
+path = "."
+ipkg = "edi-880.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.edi-880-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

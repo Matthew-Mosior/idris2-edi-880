@@ -1,0 +1,10 @@
+package edi-880
+
+authors   = "Matthew Mosior"
+brief     = "Stack-safe and efficient parser for the EDI-880 Grocery Products Invoice format."
+license   = "BSD-3 Clause"
+version   = 0.1.0
+sourcedir = "src"
+depends   = ilex
+modules   = EDI880.Parser
+          , EDI880.Show
